@@ -1,2 +1,3 @@
 codeforces - 2248B [sorting]
 codeforces - 2284B [greedy]
+codeforces - 2179C [observation]
