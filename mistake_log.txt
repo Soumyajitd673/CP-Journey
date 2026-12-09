@@ -1,1 +1,2 @@
-1. codeforces - 1829E [bfs] its better to avoid recursive dfs. instead use itrative dfs / bfs.
+1. codeforces - 1829E [bfs]
+2. codeforces - 1829D [dfs]
