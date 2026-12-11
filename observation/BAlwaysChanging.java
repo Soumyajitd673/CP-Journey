@@ -1,6 +1,6 @@
 // codeforces - 2285A
 
-package obervation;
+package observation;
 import java.util.Scanner;
 
 public class BAlwaysChanging {

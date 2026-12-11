@@ -2,7 +2,7 @@
 
 // Hint - there is no possible senario where multiple groups have non zero and sum 
 
-package obervation;
+package observation;
 import java.util.Scanner;
 
 public class BHamonOdyssey {

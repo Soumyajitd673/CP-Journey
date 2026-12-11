@@ -7,7 +7,7 @@
 // for any number in between x_i < min(a_i) where k in less than the 0 case.
 
 
-package obervation;
+package observation;
 import java.util.Scanner;
 
 public class CBlackslexAndNumberTheory {
