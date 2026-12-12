@@ -1,3 +1,4 @@
+package contests.Div3_11_dec_26;
 import java.util.Arrays;
 import java.util.Scanner;
 
@@ -35,34 +36,39 @@ public class EDivisionPath {
                 return Integer.compare(b.x, a.x);
             });
 
-            boolean[] vis = new boolean[n];
-            int maxPath = 0;
+
+            int[] temp = new int[n];
+            int end = 0;
 
             for (int i=0; i<n; i++){
-                vis[i] = true;
-                maxPath = Math.max(maxPath, dfs(i, nodes, vis));
-            }
 
-            System.out.println(maxPath);
+                int y = nodes[i].y;
+
+                int l = 0;
+                int r = end - 1;
+
+                while (l <= r) {
+                    
+                    int m = (l + r) / 2;
+
+                    if (temp[m] < y){
+                        r = m - 1;
+                    }
+                    else{
+                        l = m + 1;
+                    }
+                }
+
+                temp[l] = y;
+
+                if (l == end){
+                    end ++;
+                }
+            }
+            
+            System.out.println(end);
         }
 
         sc.close();
-    }
-
-    private static int dfs(int curr, Node[] nodes, boolean[] vis){
-
-        int maxPath = 0;
-
-        for (int i=curr+1; i<nodes.length; i++){
-
-            if (nodes[curr].y >= nodes[i].y){
-                vis[i] = true;
-                maxPath = Math.max(maxPath, dfs(i, nodes, vis));
-            }
-        }
-
-        vis[curr] = false;
-
-        return maxPath + 1;
     }
 }

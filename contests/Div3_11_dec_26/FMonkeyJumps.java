@@ -1,3 +1,6 @@
+// incomplete
+
+package contests.Div3_11_dec_26;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.LinkedList;
@@ -47,15 +50,16 @@ public class FMonkeyJumps {
 
                         jumps[nb] = jumps[curr] + 1;
                         q.offer(nb);
+                    }
 
-                        for (int nbOfNb : adj.get(nb)){
+                    for (int nbOfNb : adj.get(nb)){
 
-                            if (h[nbOfNb] - h[curr] <= h[curr] - h[nb] && (jumps[curr] + 1 < jumps[nbOfNb] || jumps[nbOfNb] == -1)){
-                                jumps[nbOfNb] = jumps[curr] + 1;
-                                q.offer(nbOfNb);
-                            }
+                        if (h[curr] >= h[nb] && h[nbOfNb] - h[curr] <= h[curr] - h[nb] && (jumps[curr] + 1 < jumps[nbOfNb] || jumps[nbOfNb] == -1)){
+                            jumps[nbOfNb] = jumps[curr] + 1;
+                            q.offer(nbOfNb);
                         }
                     }
+                    
                 }
             }
 
